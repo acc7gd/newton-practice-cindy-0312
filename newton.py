@@ -78,4 +78,5 @@ def optimize(x0, f):
     #The code for optimize function looks good
     #The code for gradient function looks good
     #The code for hessian function looks good
+    #The stopping function seems like it will work
     
